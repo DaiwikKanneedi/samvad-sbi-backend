@@ -1,0 +1,20 @@
+# Credentials & Keys
+.env
+*.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
+.antigravity/
+
+# Virtual Environments
+venv/
+.venv/
+env/
